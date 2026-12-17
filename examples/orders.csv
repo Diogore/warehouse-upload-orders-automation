@@ -1,0 +1,5 @@
+order_id,item_code,quantity
+ORD-1001,SKU-101,12
+ORD-1001,SKU-102,3
+ORD-1002,SKU-101,8
+ORD-1003,SKU-103,20
